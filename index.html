@@ -337,8 +337,10 @@
     .fin__inner { grid-template-columns: 1fr; gap: var(--v-6); padding-top: var(--v-8); }
     .fin__inner h2 { font-size: clamp(1.8rem, 1.2rem + 3vw, 2.4rem); }
     .fin__tel { font-size: var(--v-t-lg); }
-    .foot span:last-child { display: none; }
+    .foot > span:last-of-type { display: none; }
   }
+  .foot__policy { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; transition: color .16s ease; }
+  .foot__policy:hover, .foot__policy:focus-visible { color: var(--v-accent); }
 </style>
 </head>
 <body>
@@ -717,6 +719,7 @@
           <footer class="foot">
             <span>На полях · репетитор по {{предмет}} · {{город}}</span>
             <span>Экзамен, разговорный, школьная программа · онлайн и очно</span>
+            <a class="foot__policy" href="policy.html">Политика обработки персональных данных</a>
           </footer>
         </div>
       </div>
